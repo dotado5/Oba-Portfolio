@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent, type ChangeEvent } from "react";
+import { useState, type FormEvent, type ChangeEvent, type JSX } from "react";
 import { CONTACT_EMAIL, SOCIAL_LINKS } from "@/lib/data";
 import type { ContactFormState } from "@/lib/types";
 
